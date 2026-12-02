@@ -1,5 +1,9 @@
 # Token Radar
 
+[![Token Radar](https://make.fun/badge/token-radar-01.svg)](https://make.fun/bounty/token-radar-01)
+[![Rank](https://make.fun/badge/token-radar-01/gen69x/token-radar/rank.svg)](https://make.fun/bounty/token-radar-01)
+[![Reward](https://make.fun/badge/token-radar-01/gen69x/token-radar/reward.svg)](https://make.fun/bounty/token-radar-01)
+
 A pre-token launch radar for the sealed DefiLlama snapshot used by make.fun bounty
 `token-radar-01`. It ranks every protocol on the watchlist and adds the largest
 pre-token protocols below it. One deterministic model scores every row; no protocol
